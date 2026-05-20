@@ -54,7 +54,7 @@
                 required
                 minlength="2"
                 maxlength="40"
-                pattern="[A-Za-zА-Яа-яЁё -]+"
+                pattern="[A-Za-zА-Яа-яЁё\- ]+"
                 data-error-message="Разрешены только латинские, кириллические буквы, дефис и пробелы."
               />
               <span class="popup__error" id="user-name-error"></span>
@@ -70,7 +70,7 @@
                 minlength="2"
                 maxlength="200"
               />
-              <span class="popup__error user-description-error"></span>
+              <span class="popup__error" id="user-description-error"></span>
             </label>
             <button
               type="submit"
@@ -99,7 +99,7 @@
                 required
                 minlength="2"
                 maxlength="30"
-                pattern="[A-Za-zА-Яа-яЁё -]+"
+                pattern="[A-Za-zА-Яа-яЁё\- ]+"
                 data-error-message="Разрешены только латинские, кириллические буквы, дефис и пробелы."
               />
               <span class="popup__error" id="place-name-error"></span>
